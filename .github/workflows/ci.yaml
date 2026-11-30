@@ -102,7 +102,7 @@ jobs:
       - name: Coverage comment and badge
         id: coverage_comment
         if: env.COVERAGE_JOB == 'true'
-        uses: py-cov-action/python-coverage-comment-action@v4.5
+        uses: py-cov-action/python-coverage-comment-action@v4.7
         with:
           GITHUB_TOKEN: ${{ github.token }}
 
